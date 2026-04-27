@@ -4,4 +4,4 @@
 
 
 Alamku adalah website informasi dan pengelolaan data destinasi wisata alam Indonesia.
-Website ini dibuat untuk menampilkan berbagai tempat wisata alam di Indonesia seperti gunung, pantai, air terjun, hutan, dan danau — lengkap dengan lokasi, biaya masuk, rating, dan deskripsi singkat setiap destinasi.
+Website ini dibuat untuk menampilkan berbagai tempat wisata alam di Indonesia seperti gunung, pantai, air terjun, hutan, dan danau lengkap dengan lokasi, biaya masuk, rating, dan deskripsi singkat setiap destinasi.
